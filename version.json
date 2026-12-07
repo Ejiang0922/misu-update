@@ -1,0 +1,20 @@
+{
+  "android": {
+    "code": 46,
+    "name": "6.3",
+    "url": "https://cdn.jsdelivr.net/gh/Ejiang0922/misu-update@main/android/misu-v6.3.apk",
+    "note": "优化页面切换与返回动画；播放页新增选源入口"
+  },
+  "pc": {
+    "code": 63,
+    "name": "6.3",
+    "url": "",
+    "note": ""
+  },
+  "tv": {
+    "code": 7,
+    "name": "1.6",
+    "url": "",
+    "note": ""
+  }
+}
