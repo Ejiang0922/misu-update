@@ -1,12 +1,12 @@
 {
   "android": {
-    "code": 47,
-    "name": "6.4",
+    "code": 48,
+    "name": "6.5",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.4/misu-v6.4.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.3/misu-v6.3.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.5/misu-v6.5.apk",
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.4/misu-v6.4.apk"
     ],
-    "note": "新增应用内自动更新；页面切换与返回动画优化；播放页新增选源入口"
+    "note": "首页左右滑切换热播剧集/国产新剧/热播综艺等分类，带平滑滑动动画；标签与页面双向联动；每分类独立记忆滚动位置"
   },
   "pc": {
     "code": 63,
