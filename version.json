@@ -1,12 +1,12 @@
 {
   "android": {
-    "code": 49,
-    "name": "6.6",
+    "code": 50,
+    "name": "6.7",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.6/misu-v6.6.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.5/misu-v6.5.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.7/misu-v6.7.apk",
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.6/misu-v6.6.apk"
     ],
-    "note": "更新弹窗新增安装提示说明：解释系统「未知来源」提示为正常现象、首次允许一次安装权限即可、签名固定；首页左右滑切换分类"
+    "note": "修复自动更新：多清单源取最新版本，避免 CDN 缓存滞后导致收不到推送；优化安装提示说明。"
   },
   "pc": {
     "code": 63,
