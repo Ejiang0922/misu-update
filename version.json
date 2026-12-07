@@ -1,12 +1,12 @@
 {
   "android": {
-    "code": 48,
-    "name": "6.5",
+    "code": 49,
+    "name": "6.6",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.5/misu-v6.5.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.4/misu-v6.4.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.6/misu-v6.6.apk",
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.5/misu-v6.5.apk"
     ],
-    "note": "首页左右滑切换热播剧集/国产新剧/热播综艺等分类，带平滑滑动动画；标签与页面双向联动；每分类独立记忆滚动位置"
+    "note": "更新弹窗新增安装提示说明：解释系统「未知来源」提示为正常现象、首次允许一次安装权限即可、签名固定；首页左右滑切换分类"
   },
   "pc": {
     "code": 63,
