@@ -2,19 +2,24 @@
   "android": {
     "code": 46,
     "name": "6.3",
-    "url": "https://cdn.jsdelivr.net/gh/Ejiang0922/misu-update@main/android/misu-v6.3.apk",
-    "note": "优化页面切换与返回动画；播放页新增选源入口"
+    "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.3/misu-v6.3.apk",
+      "https://gh-proxy.com/https://github.com/Ejiang0922/misu-update/releases/download/v6.3/misu-v6.3.apk",
+      "https://ghproxy.net/https://github.com/Ejiang0922/misu-update/releases/download/v6.3/misu-v6.3.apk"
+    ],
+    "note": "页面切换与返回动画优化；播放页新增选源入口"
   },
   "pc": {
     "code": 63,
     "name": "6.3",
-    "url": "",
+    "urls": [],
     "note": ""
   },
   "tv": {
     "code": 7,
     "name": "1.6",
-    "url": "",
+    "urls": [],
     "note": ""
-  }
+  },
+  "manifest": "https://cdn.jsdelivr.net/gh/Ejiang0922/misu-update@main/version.json"
 }
