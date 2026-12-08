@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 58,
-    "name": "6.15",
+    "code": 59,
+    "name": "6.16",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.16/misu-v6.16.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.15/misu-v6.15.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.14/misu-v6.14.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.12/misu-v6.12.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.14/misu-v6.14.apk"
     ],
-    "note": "修复动漫/少儿/美剧海报加载：TMDB 哈希图 URL 识别 + 多源并发竞速（官方/代理/新域名），海报正常显示不再卡住。"
+    "note": "优化播放线路：移除无用的备用线路、同名残缺线路去重（只留集数最全的），修复选线路时高亮错位到别的源的问题。"
   },
   "pc": {
     "code": 63,
