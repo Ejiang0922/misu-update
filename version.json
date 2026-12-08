@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 57,
-    "name": "6.14",
+    "code": 58,
+    "name": "6.15",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.15/misu-v6.15.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.14/misu-v6.14.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.12/misu-v6.12.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.11/misu-v6.11.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.12/misu-v6.12.apk"
     ],
-    "note": "首页海报加载提速（并发竞速+自建站主源，冷启动5秒出图）；首页整页滚动，标题与最近观看不再置顶。"
+    "note": "修复动漫/少儿/美剧海报加载：TMDB 哈希图 URL 识别 + 多源并发竞速（官方/代理/新域名），海报正常显示不再卡住。"
   },
   "pc": {
     "code": 63,
