@@ -1,12 +1,12 @@
 {
   "android": {
-    "code": 51,
-    "name": "6.8",
+    "code": 52,
+    "name": "6.9",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.8/misu-v6.8.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.7/misu-v6.7.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.9/misu-v6.9.apk",
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.8/misu-v6.8.apk"
     ],
-    "note": "首页/分类标签自动换行；分类页筛选默认展开；新增动漫、少儿节目分类。"
+    "note": "「我的」页新增“关于”（显示当前版本 + 更新检测说明）与“检查更新”手动入口。"
   },
   "pc": {
     "code": 63,
