@@ -1,12 +1,12 @@
 {
   "android": {
-    "code": 54,
-    "name": "6.11",
+    "code": 55,
+    "name": "6.12",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.11/misu-v6.11.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.10/misu-v6.10.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.12/misu-v6.12.apk",
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.11/misu-v6.11.apk"
     ],
-    "note": "下拉刷新加速：片单多节点并发竞速（谁快用谁）+ 自建站主源 + 分类多文件并发拉取，刷新不再长时间转圈。"
+    "note": "详情页加载提速：进入影片页用搜索卡信息秒显（标题/海报/简介），分集与线路改为后台并发加载；聚合接口加剧名缓存，重复观看更快。"
   },
   "pc": {
     "code": 63,
