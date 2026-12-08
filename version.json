@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 59,
-    "name": "6.16",
+    "code": 60,
+    "name": "6.17",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.17/misu-v6.17.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.16/misu-v6.16.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.15/misu-v6.15.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.14/misu-v6.14.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.15/misu-v6.15.apk"
     ],
-    "note": "优化播放线路：移除无用的备用线路、同名残缺线路去重（只留集数最全的），修复选线路时高亮错位到别的源的问题。"
+    "note": "更新包支持断点续传：网络中断后再次更新从已下载位置继续，不再从头重下；换下载源也能接着传，下载完成校验包完整性。"
   },
   "pc": {
     "code": 63,
