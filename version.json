@@ -1,12 +1,12 @@
 {
   "android": {
-    "code": 52,
-    "name": "6.9",
+    "code": 53,
+    "name": "6.10",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.9/misu-v6.9.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.8/misu-v6.8.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.10/misu-v6.10.apk",
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.9/misu-v6.9.apk"
     ],
-    "note": "「我的」页新增“关于”（显示当前版本 + 更新检测说明）与“检查更新”手动入口。"
+    "note": "分类页改为整页一起滚动：标题栏/分类标签/筛选面板随影片列表一起上滑，不再被展开的筛选面板占满屏幕。"
   },
   "pc": {
     "code": 63,
