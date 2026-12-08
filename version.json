@@ -1,12 +1,12 @@
 {
   "android": {
-    "code": 53,
-    "name": "6.10",
+    "code": 54,
+    "name": "6.11",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.10/misu-v6.10.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.9/misu-v6.9.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.11/misu-v6.11.apk",
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.10/misu-v6.10.apk"
     ],
-    "note": "分类页改为整页一起滚动：标题栏/分类标签/筛选面板随影片列表一起上滑，不再被展开的筛选面板占满屏幕。"
+    "note": "下拉刷新加速：片单多节点并发竞速（谁快用谁）+ 自建站主源 + 分类多文件并发拉取，刷新不再长时间转圈。"
   },
   "pc": {
     "code": 63,
