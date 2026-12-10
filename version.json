@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 60,
-    "name": "6.17",
+    "code": 61,
+    "name": "6.18",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.18/misu-v6.18.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.17/misu-v6.17.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.16/misu-v6.16.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.15/misu-v6.15.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.16/misu-v6.16.apk"
     ],
-    "note": "更新包支持断点续传：网络中断后再次更新从已下载位置继续，不再从头重下；换下载源也能接着传，下载完成校验包完整性。"
+    "note": "播放体验升级：双击画面暂停/播放，暂停时中央显示大图标；加大播放缓冲+分片本地缓存+连接复用，看视频更流畅不卡顿。"
   },
   "pc": {
     "code": 63,
