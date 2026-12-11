@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 63,
-    "name": "6.20",
+    "code": 64,
+    "name": "6.21",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.21/misu-v6.21.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.20/misu-v6.20.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.19/misu-v6.19.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.18/misu-v6.18.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.19/misu-v6.19.apk"
     ],
-    "note": "修复两处体验：横向滑动改为一次手势固定快进/后退10秒（不再滑半屏跳50秒）；开启自动全屏后，播放返回上一页自动复位竖屏，不再锁横屏。"
+    "note": "首页改为全局滚动：上滑时品牌栏、分类标签、最近观看与海报一起滚走，不再置顶固定（与分类页一致）；左右滑动切换分类、滚动位置记忆保持。"
   },
   "pc": {
     "code": 63,
