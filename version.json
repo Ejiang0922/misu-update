@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 61,
-    "name": "6.18",
+    "code": 62,
+    "name": "6.19",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.19/misu-v6.19.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.18/misu-v6.18.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.17/misu-v6.17.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.16/misu-v6.16.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.17/misu-v6.17.apk"
     ],
-    "note": "播放体验升级：双击画面暂停/播放，暂停时中央显示大图标；加大播放缓冲+分片本地缓存+连接复用，看视频更流畅不卡顿。"
+    "note": "播放器新增下一集按钮、双击暂停大图标、画面比例(适应/填充/16:9)与自动全屏开关、单击呼出状态栏、屏幕常亮；滑动改为固定10秒步进；首页标题/最近观看固定；长剧选集自动定位；搜索1秒防抖；更新下载提速；移除手动解析入口。"
   },
   "pc": {
     "code": 63,
