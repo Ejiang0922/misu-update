@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 65,
-    "name": "6.22",
+    "code": 66,
+    "name": "6.23",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.23/misu-v6.23.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.22/misu-v6.22.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.21/misu-v6.21.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.20/misu-v6.20.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.21/misu-v6.21.apk"
     ],
-    "note": "首页表头改为折叠式：上下滑时品牌栏/分类标签/最近观看与海报一起滚走；左右滑切分类时表头固定不动，不再出现表头跟着分页滑动的问题。"
+    "note": "选集改分段：每 100 集一段（1-100/101-200…）；最近观看续播、切换线路、播下一集时自动切到当前集所在段并滚动定位、高亮该集，不再从头铺开上千集。"
   },
   "pc": {
     "code": 65,
