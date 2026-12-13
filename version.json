@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 66,
-    "name": "6.23",
+    "code": 67,
+    "name": "6.24",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.24/misu-v6.24.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.23/misu-v6.23.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.22/misu-v6.22.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.21/misu-v6.21.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.22/misu-v6.22.apk"
     ],
-    "note": "选集改分段：每 100 集一段（1-100/101-200…）；最近观看续播、切换线路、播下一集时自动切到当前集所在段并滚动定位、高亮该集，不再从头铺开上千集。"
+    "note": "播放体验优化：① 左上角集数/片名不再常显，点击播放页随播放条一起出现；② 播放条新增缓存/缓冲进度显示；③ 线路优化——移除无响应源、好好线路降到末尾，播放失败自动切到下一条能播的线路；④ 加大缓冲+HLS分片后台预取，播放更流畅。"
   },
   "pc": {
     "code": 65,
