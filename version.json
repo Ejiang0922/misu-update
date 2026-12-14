@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 68,
-    "name": "6.25",
+    "code": 69,
+    "name": "6.26",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.26/misu-v6.26.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.25/misu-v6.25.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.24/misu-v6.24.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.23/misu-v6.23.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.24/misu-v6.24.apk"
     ],
-    "note": "播放条缓冲进度修复：改用本地真实缓存的分片比例作为缓冲进度数据源（HLS 走本地代理时 Media3 原缓冲值返回 0 导致缓冲段画不出来），缓冲段改为浅灰白与橙色已播放段清晰区分，现在能直观看到已缓存多少。"
+    "note": "恢复爱奇艺线路：应要求把爱奇艺采集站加回线路列表，部分只有它能播的影片现在可以正常播放；爱奇艺排序降为备选，不抢占聚量/猫眼默认线路，需要时手动切换即可。"
   },
   "pc": {
     "code": 65,
