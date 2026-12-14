@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 69,
-    "name": "6.26",
+    "code": 70,
+    "name": "6.27",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.27/misu-v6.27.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.26/misu-v6.26.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.25/misu-v6.25.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.24/misu-v6.24.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.25/misu-v6.25.apk"
     ],
-    "note": "恢复爱奇艺线路：应要求把爱奇艺采集站加回线路列表，部分只有它能播的影片现在可以正常播放；爱奇艺排序降为备选，不抢占聚量/猫眼默认线路，需要时手动切换即可。"
+    "note": "缓冲进度持续优化：新增后台持续预取，每 2 秒从当前播放位置往后自动补足约 5 分钟的缓冲，缓冲条不再\"停住\"，会随播放持续向前推进，观看更流畅；配合原有的本地分片缓存与失败自动换线路。"
   },
   "pc": {
     "code": 65,
