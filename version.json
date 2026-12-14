@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 71,
-    "name": "6.28",
+    "code": 72,
+    "name": "6.29",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.29/misu-v6.29.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.28/misu-v6.28.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.27/misu-v6.27.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.26/misu-v6.26.apk"
     ],
-    "note": "播放控制条右下角新增齿轮设置入口，自动全屏开关一键直达；保留原有的持续缓冲、失败自动换线路与本地分片缓存优化。"
+    "note": "播放控制条右下角新增齿轮图标，一键打开自动全屏设置（精简弹窗，横屏也能完整显示）；保留原有持续缓冲、失败自动换线路与本地分片缓存优化。"
   },
   "pc": {
     "code": 65,
