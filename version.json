@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 67,
-    "name": "6.24",
+    "code": 68,
+    "name": "6.25",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.25/misu-v6.25.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.24/misu-v6.24.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.23/misu-v6.23.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.22/misu-v6.22.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.23/misu-v6.23.apk"
     ],
-    "note": "播放体验优化：① 左上角集数/片名不再常显，点击播放页随播放条一起出现；② 播放条新增缓存/缓冲进度显示；③ 线路优化——移除无响应源、好好线路降到末尾，播放失败自动切到下一条能播的线路；④ 加大缓冲+HLS分片后台预取，播放更流畅。"
+    "note": "播放条缓冲进度修复：改用本地真实缓存的分片比例作为缓冲进度数据源（HLS 走本地代理时 Media3 原缓冲值返回 0 导致缓冲段画不出来），缓冲段改为浅灰白与橙色已播放段清晰区分，现在能直观看到已缓存多少。"
   },
   "pc": {
     "code": 65,
