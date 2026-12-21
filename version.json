@@ -1,13 +1,13 @@
 {
   "android": {
-    "code": 77,
-    "name": "6.34",
+    "code": 78,
+    "name": "6.35",
     "urls": [
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.35/misu-v6.35.apk",
       "https://github.com/Ejiang0922/misu-update/releases/download/v6.34/misu-v6.34.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.32/misu-v6.32.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.30/misu-v6.30.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.32/misu-v6.32.apk"
     ],
-    "note": "修复旧升级包缓存：升级包按版本命名并在发现新版/下载前自动清理旧包，不再误装旧版本；播放倍速补齐 1.5x/2x/3x 且全部档位一屏可见；保留缓冲到片尾、齿轮自动全屏入口与右上角系统时间。"
+    "note": "修复播放串片：同名影片（如《隐瞒之事》内地剧2026 与 日本动漫2020/剧场版/电影解说）按年份+地区+类型精确识别，点剧不再误播动漫，线路/选集/官方源全部锁定当前影片；保留缓冲到片尾、齿轮自动全屏、右上角系统时间与 0.5~3x 全倍速。"
   },
   "pc": {
     "code": 65,
