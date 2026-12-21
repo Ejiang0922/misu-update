@@ -1,13 +1,11 @@
 {
   "android": {
-    "code": 78,
-    "name": "6.35",
+    "code": 79,
+    "name": "6.36",
     "urls": [
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.35/misu-v6.35.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.34/misu-v6.34.apk",
-      "https://github.com/Ejiang0922/misu-update/releases/download/v6.32/misu-v6.32.apk"
+      "https://github.com/Ejiang0922/misu-update/releases/download/v6.36/misu-v6.36.apk"
     ],
-    "note": "修复播放串片：同名影片（如《隐瞒之事》内地剧2026 与 日本动漫2020/剧场版/电影解说）按年份+地区+类型精确识别，点剧不再误播动漫，线路/选集/官方源全部锁定当前影片；保留缓冲到片尾、齿轮自动全屏、右上角系统时间与 0.5~3x 全倍速。"
+    "note": "修复更新安装失败：部分用户更新时系统提示「解析软件包时出现问题(33)/packageInfo is null」。根因是断点续传把不同镜像/不同版本的数据拼进同一个包，产生头尾合法但内部损坏的安装包。现在每个下载源使用独立分片、绝不混拼，下载后用安卓系统校验包是否完整且版本正确，坏包自动丢弃重下；同时移除旧版本包兜底。播放串片修复、缓冲到片尾、齿轮自动全屏、右上角系统时间与 0.5~3x 全倍速均保留。"
   },
   "pc": {
     "code": 65,
